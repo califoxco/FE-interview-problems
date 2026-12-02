@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# local progress, timers and saved code
+.data/
+*.log
+.DS_Store

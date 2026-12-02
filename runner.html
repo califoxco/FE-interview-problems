@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Runner</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 16px; color: #1c1f26; background: #fff; font-size: 15px; }
+      button { font: inherit; padding: 5px 12px; margin: 2px; border: 1px solid #b8bdc9; border-radius: 6px; background: #f3f4f7; cursor: pointer; }
+      button:hover:not(:disabled) { background: #e6e8ee; }
+      button:disabled { opacity: 0.5; cursor: not-allowed; }
+      input, select { font: inherit; padding: 5px 8px; margin: 2px; border: 1px solid #b8bdc9; border-radius: 6px; }
+      table { border-collapse: collapse; } td, th { border: 1px solid #d5d8e0; padding: 4px 10px; text-align: left; }
+      ul { padding-left: 20px; } li { margin: 4px 0; }
+      .done { text-decoration: line-through; opacity: 0.55; }
+      .filled { color: #e8a700; }
+      .error, [data-testid^='error'] { color: #c62828; }
+      .overlay, [data-testid='overlay'] { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); display: grid; place-items: center; }
+      [role='dialog'] { background: #fff; padding: 20px; border-radius: 10px; min-width: 240px; }
+      #__error { white-space: pre-wrap; font: 12px/1.5 ui-monospace, Consolas, monospace; color: #b71c1c; background: #fdecea; padding: 12px; border-radius: 8px; display: none; margin-bottom: 12px; }
+      #__note { color: #777; font-style: italic; }
+    </style>
+  </head>
+  <body>
+    <div id="__error"></div>
+    <div id="root"></div>
+    <script type="module" src="/src/runner/main.js"></script>
+  </body>
+</html>
